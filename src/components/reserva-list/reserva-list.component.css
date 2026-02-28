@@ -1,0 +1,79 @@
+.table-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  font-family: sans-serif;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+h2 {
+  padding: 1rem;
+  margin: 0;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+  color: #333;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+th {
+  background-color: #f1f3f5;
+  color: #495057;
+  font-weight: 600;
+}
+
+tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* Estilos para el botón de cancelar */
+.btn-cancelar {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.btn-cancelar:hover:not(:disabled) {
+  background-color: #c82333;
+}
+
+.btn-cancelar:disabled {
+  background-color: #e9ecef;
+  color: #adb5bd;
+  cursor: not-allowed;
+}
+
+/* Estilos para las etiquetas de estado (Badges) */
+.badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.pending { background-color: #fff3cd; color: #856404; }
+.active { background-color: #d4edda; color: #155724; }
+.completed { background-color: #cce5ff; color: #004085; }
+.cancelled { background-color: #f8d7da; color: #721c24; }
+
+.no-data {
+  padding: 2rem;
+  text-align: center;
+  color: #6c757d;
+}
